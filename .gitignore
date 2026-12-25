@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Secrets - never upload these
+.env
+.env.*
+!.env.example
+
+# OS, editor and log files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
