@@ -1,4 +1,5 @@
 import { Target } from 'lucide-react'
+import ServerWakeNotice from '../components/ServerWakeNotice'
 
 export default function AuthLayout({ title, subtitle, children }) {
   return (
@@ -23,6 +24,7 @@ export default function AuthLayout({ title, subtitle, children }) {
 
       <div className="flex items-center justify-center bg-white px-6 py-12">
         <div className="w-full max-w-sm">
+          <ServerWakeNotice />
           <h1 className="text-2xl font-semibold text-navy-900">{title}</h1>
           <p className="mt-1 mb-8 text-sm text-slate-500">{subtitle}</p>
           {children}

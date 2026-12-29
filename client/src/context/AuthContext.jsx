@@ -1,5 +1,5 @@
 import { createContext, useContext, useState } from 'react'
-import api from '../services/api'
+import api, { pingServer } from '../services/api'
 
 const AuthContext = createContext(null)
 
@@ -22,6 +22,7 @@ export function AuthProvider({ children }) {
   }
 
   const login = async (email, password) => {
+    await pingServer() // wait here if the free server is still waking up
     const { data } = await api.post('/auth/login', { email, password })
     startSession(data)
   }
@@ -29,6 +30,7 @@ export function AuthProvider({ children }) {
   // Creates the account but does not log in yet. The page shows the recovery code first,
   // then calls startSession.
   const register = async (name, email, password) => {
+    await pingServer()
     const { data } = await api.post('/auth/register', { name, email, password })
     return data
   }
