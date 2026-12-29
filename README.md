@@ -12,7 +12,10 @@ Keep every application, interview and follow-up in one place, so you never miss 
 ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb&logoColor=white)
 ![JWT](https://img.shields.io/badge/Auth-JWT-000000?logo=jsonwebtokens&logoColor=white)
 
-**[Report a bug](https://github.com/thrishajagadhi2003-pixel/ApplyTrack/issues)**
+**[Live demo](https://apply-track-flame.vercel.app)** · **[Report a bug](https://github.com/thrishajagadhi2003-pixel/ApplyTrack/issues)**
+
+> Try it with the demo account: `demo@example.com` / `Demo@1234#`
+> The server sleeps when nobody is using it, so the first login can take up to a minute.
 
 </div>
 
