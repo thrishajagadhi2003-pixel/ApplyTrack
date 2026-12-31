@@ -46,10 +46,10 @@ const rules = [
     advice: 'Do not click. Open the company website yourself.',
   },
   {
-    id: 'PRESSURE',
+   id: 'PRESSURE',
     label: 'Pressure to act quickly',
     points: 10,
-    patterns: [/\b(pay|confirm|join|reply)\b.{0,20}\b(today|immediately|now|within \d+ (hours?|minutes?))\b/i,
+    patterns: [/\b(pay|confirm|join|reply)\b.{0,40}\b(today|immediately|now|within \d+ (hours?|minutes?))\b/i,
       /\b(last chance|limited slots|innaike)\b/i],
     advice: 'Take time to verify before doing anything.',
   },

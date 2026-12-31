@@ -8,6 +8,7 @@ import authRoutes from './routes/authRoutes.js'
 import applicationRoutes from './routes/applicationRoutes.js'
 import interviewRoutes from './routes/interviewRoutes.js'
 import reminderRoutes from './routes/reminderRoutes.js'
+import shieldRoutes from './routes/shieldRoutes.js'
 
 dotenv.config()
 
@@ -60,6 +61,7 @@ app.use('/api/auth', authLimiter, authRoutes)
 app.use('/api/applications', applicationRoutes)
 app.use('/api/interviews', interviewRoutes)
 app.use('/api/reminders', reminderRoutes)
+app.use('/api/shield', shieldRoutes)
 
 // Unknown API route
 app.use('/api', (req, res) => {

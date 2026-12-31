@@ -1,7 +1,7 @@
 import { NavLink } from 'react-router-dom'
 import {
   LayoutDashboard, Briefcase, PlusCircle, CalendarDays,
-  BellRing, BarChart3, Settings, Target, LogOut,
+  BellRing, BarChart3, Settings, Target, LogOut, ShieldAlert,
 } from 'lucide-react'
 import { useAuth } from '../context/AuthContext'
 
@@ -12,6 +12,7 @@ const links = [
   { to: '/interviews', label: 'Interviews', icon: CalendarDays },
   { to: '/reminders', label: 'Follow-ups', icon: BellRing },
   { to: '/analytics', label: 'Analytics', icon: BarChart3 },
+  { to: '/shield', label: 'Shield', icon: ShieldAlert },
   { to: '/settings', label: 'Settings', icon: Settings },
 ]
 
