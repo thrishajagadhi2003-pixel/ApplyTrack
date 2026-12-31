@@ -12,6 +12,8 @@ const rules = [
       /\b(registration|training|processing|security|verification|joining|laptop)\s+(fees?|deposit|charges?|amount)\b/i,
       /\b(pay|send|deposit|transfer|gpay|phonepe)\b.{0,40}(\bfees?\b|\bdeposit\b|\bamount\b|\brs\b|\binr\b|₹)/i,
       /\b(fees?|amount)\b.{0,20}\b(kattunga|kattanum|pay pannunga|anuppunga)\b/i,
+      /(?<!\b(we|company)\s+(will\s+)?)\b(pay|transfer|deposit|gpay|phonepe|paytm)\s+(me\s+|us\s+)?((rs|inr)\s*|₹\s*)?\d[\d,]{2,}/i,
+      /\b\d[\d,]{2,}\s*(rs\s*)?(pay pannunga|kattunga|kattanum|anuppunga)\b/i,
     ],
     advice: 'Do not pay. Check with the company using contact details from its official website.',
   },
@@ -46,7 +48,7 @@ const rules = [
     advice: 'Do not click. Open the company website yourself.',
   },
   {
-   id: 'PRESSURE',
+    id: 'PRESSURE',
     label: 'Pressure to act quickly',
     points: 10,
     patterns: [/\b(pay|confirm|join|reply)\b.{0,40}\b(today|immediately|now|within \d+ (hours?|minutes?))\b/i,

@@ -1,5 +1,6 @@
 import mongoose from 'mongoose'
 import Application from '../models/Application.js'
+import ScamCheck from '../models/ScamCheck.js'
 import {
   rules, textError, appliedDateError, salaryError, urlError,
 } from '../utils/validators.js'
@@ -112,6 +113,7 @@ export async function deleteApplication(req, res) {
     if (!application) {
       return res.status(404).json({ message: 'Application not found.' })
     }
+    await ScamCheck.updateMany({ userId: req.userId, applicationId: req.params.id }, { applicationId: null })
     res.json({ message: 'Application deleted.' })
   } catch (error) {
     handleError(res, error)
