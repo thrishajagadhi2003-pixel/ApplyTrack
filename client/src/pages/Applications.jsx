@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Search, Trash2, Plus } from 'lucide-react'
 import StatusBadge from '../components/StatusBadge'
+import { SafetyBadges } from '../components/ShieldBadges'
 import { useApplications } from '../context/ApplicationsContext'
 
 const statuses = ['Applied', 'Shortlisted', 'Interview', 'Selected', 'Rejected']
@@ -112,6 +113,9 @@ export default function Applications() {
           <option value="newest">Newest first</option>
           <option value="oldest">Oldest first</option>
         </select>
+      </div>
+            <div>
+        <SafetyBadges applications={visible} />
       </div>
 
       <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">

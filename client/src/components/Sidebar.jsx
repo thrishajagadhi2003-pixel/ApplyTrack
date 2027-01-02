@@ -1,4 +1,5 @@
 import { NavLink } from 'react-router-dom'
+import { AlertsLink } from '../pages/Alerts'
 import {
   LayoutDashboard, Briefcase, PlusCircle, CalendarDays,
   BellRing, BarChart3, Settings, Target, LogOut, ShieldAlert,
@@ -56,6 +57,7 @@ export default function Sidebar({ open, onClose }) {
             </NavLink>
           ))}
         </nav>
+                <AlertsLink onClose={onClose} />
 
         <div className="m-3 flex items-center gap-3 rounded-lg bg-navy-800 p-3">
           <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-500 text-sm font-semibold text-white">

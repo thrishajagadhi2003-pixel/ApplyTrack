@@ -115,10 +115,10 @@ export async function deleteApplication(req, res) {
     if (!application) {
       return res.status(404).json({ message: 'Application not found.' })
     }
-    await ScamCheck.updateMany({ userId: req.userId, applicationId: req.params.id }, { applicationId: null })
-    await CallLog.updateMany({ userId: req.userId, applicationId: req.params.id }, { applicationId: null })
-    await Verification.deleteMany({ userId: req.userId, applicationId: req.params.id })
-    await Verification.deleteMany({ userId: req.userId, applicationId: req.params.id })
+    const linked = { userId: req.userId, applicationId: req.params.id }
+    await ScamCheck.updateMany(linked, { applicationId: null })
+    await CallLog.updateMany(linked, { applicationId: null })
+    await Verification.deleteMany(linked)
     res.json({ message: 'Application deleted.' })
   } catch (error) {
     handleError(res, error)

@@ -4,6 +4,7 @@ import {
   PieChart, Pie, Cell,
 } from 'recharts'
 import StatCard from '../components/StatCard'
+import { RiskSummary } from '../components/ShieldBadges'
 import StatusBadge from '../components/StatusBadge'
 import { useApplications } from '../context/ApplicationsContext'
 import { useAuth } from '../context/AuthContext'
@@ -129,6 +130,7 @@ export default function Dashboard() {
       <div className="grid grid-cols-2 gap-4 md:grid-cols-3 xl:grid-cols-6">
         {stats.map((s) => <StatCard key={s.label} {...s} />)}
       </div>
+            <RiskSummary />
 
       <div className="grid gap-6 lg:grid-cols-3">
         <div className="lg:col-span-2">

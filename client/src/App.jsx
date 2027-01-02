@@ -9,11 +9,12 @@ import Reminders from './pages/Reminders'
 import Analytics from './pages/Analytics'
 import Settings from './pages/Settings'
 import ShieldCheck from './pages/ShieldCheck'
+import Alerts from './pages/Alerts'
+import ShieldVerify from './pages/ShieldVerify'
 import { ShieldLayout, CallLog, Timeline, SafetyCentre } from './pages/ShieldPages'
 import Login from './pages/Login'
 import Register from './pages/Register'
 import ForgotPassword from './pages/ForgotPassword'
-import ShieldVerify from './pages/ShieldVerify'
 
 export default function App() {
   return (
@@ -37,6 +38,7 @@ export default function App() {
             <Route path="verify" element={<ShieldVerify />} />
             <Route path="safety" element={<SafetyCentre />} />
           </Route>
+          <Route path="/alerts" element={<Alerts />} />
           <Route path="/settings" element={<Settings />} />
         </Route>
       </Route>
