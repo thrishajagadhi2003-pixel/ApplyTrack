@@ -8,10 +8,11 @@ import Interviews from './pages/Interviews'
 import Reminders from './pages/Reminders'
 import Analytics from './pages/Analytics'
 import Settings from './pages/Settings'
+import ShieldCheck from './pages/ShieldCheck'
+import { ShieldLayout, CallLog, Timeline, SafetyCentre } from './pages/ShieldPages'
 import Login from './pages/Login'
 import Register from './pages/Register'
 import ForgotPassword from './pages/ForgotPassword'
-import ShieldCheck from './pages/ShieldCheck'
 
 export default function App() {
   return (
@@ -28,8 +29,13 @@ export default function App() {
           <Route path="/interviews" element={<Interviews />} />
           <Route path="/reminders" element={<Reminders />} />
           <Route path="/analytics" element={<Analytics />} />
+          <Route path="/shield" element={<ShieldLayout />}>
+            <Route index element={<ShieldCheck />} />
+            <Route path="calls" element={<CallLog />} />
+            <Route path="timeline" element={<Timeline />} />
+            <Route path="safety" element={<SafetyCentre />} />
+          </Route>
           <Route path="/settings" element={<Settings />} />
-          <Route path="/shield" element={<ShieldCheck />} />
         </Route>
       </Route>
     </Routes>
