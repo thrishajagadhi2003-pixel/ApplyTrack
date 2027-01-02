@@ -4,6 +4,21 @@
 export const RULE_VERSION = '1.0'
 
 const rules = [
+    {
+    id: 'HIGH_PAY',
+    label: 'Unrealistic pay for little work',
+    points: 15,
+    patterns: [/\bearn\b.{0,30}\d[\d,]{3,}.{0,20}\b(per|a|every)\s*(day|week)\b/i,
+      /\b(liking|watching)\s+(youtube\s+)?(videos|posts|reels)\b/i],
+    advice: 'Easy work with very high pay is a warning sign. Verify before joining.',
+  },
+  {
+    id: 'LOOKALIKE_LINK',
+    label: 'Link that may imitate a company',
+    points: 15,
+    patterns: [/https?:\/\/[^\s\/]*-(careers?|jobs?|hr|hiring|recruitment|offers?)\b/i],
+    advice: 'Do not click. Search for the official company website yourself.',
+  },
   {
     id: 'FEE_DEMAND',
     label: 'Asks for money',
