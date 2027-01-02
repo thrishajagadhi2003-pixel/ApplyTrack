@@ -2,6 +2,7 @@ import mongoose from 'mongoose'
 import Application from '../models/Application.js'
 import ScamCheck from '../models/ScamCheck.js'
 import CallLog from '../models/CallLog.js'
+import Verification from '../models/Verification.js'
 import {
   rules, textError, appliedDateError, salaryError, urlError,
 } from '../utils/validators.js'
@@ -116,6 +117,8 @@ export async function deleteApplication(req, res) {
     }
     await ScamCheck.updateMany({ userId: req.userId, applicationId: req.params.id }, { applicationId: null })
     await CallLog.updateMany({ userId: req.userId, applicationId: req.params.id }, { applicationId: null })
+    await Verification.deleteMany({ userId: req.userId, applicationId: req.params.id })
+    await Verification.deleteMany({ userId: req.userId, applicationId: req.params.id })
     res.json({ message: 'Application deleted.' })
   } catch (error) {
     handleError(res, error)

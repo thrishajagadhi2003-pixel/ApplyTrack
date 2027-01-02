@@ -13,6 +13,7 @@ import { ShieldLayout, CallLog, Timeline, SafetyCentre } from './pages/ShieldPag
 import Login from './pages/Login'
 import Register from './pages/Register'
 import ForgotPassword from './pages/ForgotPassword'
+import ShieldVerify from './pages/ShieldVerify'
 
 export default function App() {
   return (
@@ -33,6 +34,7 @@ export default function App() {
             <Route index element={<ShieldCheck />} />
             <Route path="calls" element={<CallLog />} />
             <Route path="timeline" element={<Timeline />} />
+            <Route path="verify" element={<ShieldVerify />} />
             <Route path="safety" element={<SafetyCentre />} />
           </Route>
           <Route path="/settings" element={<Settings />} />

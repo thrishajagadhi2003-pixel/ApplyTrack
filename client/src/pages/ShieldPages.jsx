@@ -11,6 +11,7 @@ const tabs = [
   ['/shield', 'Quick Check'],
   ['/shield/calls', 'Call Log'],
   ['/shield/timeline', 'Timeline'],
+  ['/shield/verify', 'Verify'],
   ['/shield/safety', 'Safety Centre'],
 ]
 
